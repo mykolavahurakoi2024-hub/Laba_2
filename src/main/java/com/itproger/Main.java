@@ -2,12 +2,18 @@ package com.itproger;
 
 import java.util.Scanner;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+/**
+ * Основний клас програми для демонстрації роботи з об'єктами House.
+ * Дозволяє вводити критерії та виводити відповідні квартири.
+ */
 public class Main {
+    /**
+     * Точка входу у програму.
+     * @param args аргументи командного рядка (не використовуються)
+     */
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
-
+        // Масив об’єктів House
         House[] houses = {
                 new House(1, 101, 45.5, 2, 2, "Шевченка"),
                 new House(2, 102, 78.0, 5, 3, "Шевченка"),
